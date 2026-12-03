@@ -1,0 +1,17 @@
+[2026-12-02 18:02:50] archaea: 834 accessions, 1 file(s) each, 6 parallel
+===================
+[2026-12-02 18:04:13] archaea done
+accessions expected:  834
+accessions complete:  834  (1/1 files, md5 verified)
+accessions failed:    0   (see /projects/f_wj183_1/data/2026_RADlib/data/logs/fetch_archaea_status.tsv)
+files in anno-rna/archaea: 834
+archaea exit: 0
+[2026-12-02 18:04:14] bacteria: 22948 accessions, 1 file(s) each, 6 parallel
+curl: (22) The requested URL returned error: 503
+===================
+[2026-12-02 18:47:30] bacteria done
+accessions expected:  22948
+accessions complete:  22948  (1/1 files, md5 verified)
+accessions failed:    0   (see /projects/f_wj183_1/data/2026_RADlib/data/logs/fetch_bacteria_status.tsv)
+files in anno-rna/bacteria: 22948
+bacteria exit: 0

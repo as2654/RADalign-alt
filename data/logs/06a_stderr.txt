@@ -1,0 +1,2 @@
+22:10:02.593 [33m[WARN][0m taxid 3435891 was deleted
+wrote 69074 headers to RADlib16S_headers.txt

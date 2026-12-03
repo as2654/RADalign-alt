@@ -1,0 +1,38 @@
+# validation/lost_species.sh  2026-12-02 22:12:43  job 64667442
+old taxids whose species is absent from the rebuild: 34
+  328075    Actinocorallia cavernae                       no RefSeq assembly under this taxid now (suppressed/removed)
+  46203     Actinocorallia glomerata                      no RefSeq assembly under this taxid now (suppressed/removed)
+  1468413   Bacillus massilioanorexius                    no RefSeq assembly under this taxid now (suppressed/removed)
+  1499680   Bacillus rubiinfantis                         no RefSeq assembly under this taxid now (suppressed/removed)
+  2841263   Candidatus Minimicrobia naudis                no RefSeq assembly under this taxid now (suppressed/removed)
+  1308821   Candidatus Nitrospira salsa                   no RefSeq assembly under this taxid now (suppressed/removed)
+  3234185   Gracilimonas aurantiaca                       no RefSeq assembly under this taxid now (suppressed/removed)
+  2867439   Listeria ilorinensis                          no RefSeq assembly under this taxid now (suppressed/removed)
+  318424    Mycolicibacterium rufum                       no RefSeq assembly under this taxid now (suppressed/removed)
+  3419008   Pectobacterium sinaloense                     no RefSeq assembly under this taxid now (suppressed/removed)
+  1846211   Planomonospora algeriensis                    no RefSeq assembly under this taxid now (suppressed/removed)
+  2880703   Sangeribacter muris                           no RefSeq assembly under this taxid now (suppressed/removed)
+  2040638   Tychonema bourrellyi FEM_GT703                no RefSeq assembly under this taxid now (suppressed/removed)
+  248905    Zobellia amurskyensis                         no RefSeq assembly under this taxid now (suppressed/removed)
+  2875777   [Mycobacterium] vasticus                      no RefSeq assembly under this taxid now (suppressed/removed)
+  350058    Mycolicibacterium vanbaalenii PYR-1           1 RefSeq assemblies (1 latest), none is a reference genome; e.g. GCF_000015305.1 Complete Genome
+  875454    Peptoniphilus rhinitidis 1-13                 1 RefSeq assemblies (1 latest), none is a reference genome; e.g. GCF_000246925.1 Contig
+  2185104   Elioraea thermophila                          1 RefSeq assemblies (1 latest), none is a reference genome; e.g. GCF_003336755.1 Scaffold
+  1858653   Agromyces mangrovi Wang et al. 2018           1 RefSeq assemblies (1 latest), none is a reference genome; e.g. GCF_030296695.1 Complete Genome
+  3015175   Mesorhizobium argentiipisi                    1 RefSeq assemblies (1 latest), none is a reference genome; e.g. GCF_037179585.1 Scaffold
+  3015171   Mesorhizobium salmacidum                      1 RefSeq assemblies (1 latest), none is a reference genome; e.g. GCF_037179605.1 Contig
+  3156618   Gordonia oleivorans                           1 RefSeq assemblies (1 latest), none is a reference genome; e.g. GCF_040049135.1 Scaffold
+  237530    Paenibacillus cineris                         2 RefSeq assemblies (2 latest), none is a reference genome; e.g. GCF_018333335.1 Contig
+  45060     Legionella donaldsonii                        2 RefSeq assemblies (2 latest), none is a reference genome; e.g. GCF_900452385.1 Contig
+  1325724   Brevundimonas vancanneytii                    2 RefSeq assemblies (2 latest), none is a reference genome; e.g. GCF_901421975.1 Complete Genome
+  620903    Negativicoccus succinicivorans                reference genome now: GCF_014207605.1(no 16S annotated)
+  989370    Bradyrhizobium manausense                     reference genome now: GCF_018131105.1(no 16S annotated)
+  2913557   Aestuariivivens sediminis                     reference genome now: GCF_022662105.1(no 16S annotated)
+  1806669   Neptuniibacter pectenicola                    reference genome now: GCF_038900315.1(no 16S annotated)
+  1387277   Primorskyibacter flagellatus                  reference genome now: GCF_048268605.1(no 16S annotated)
+  1673725   Peptoniphilus lacydonensis                    reference genome now: GCF_060581885.1(no 16S annotated)
+  1763828   Hankyongella ginsenosidimutans                reference genome now: GCF_977524365.1(no 16S annotated)
+  1871029   Intestinibacillus massiliensis                reference genome now: GCF_977987795.1(no 16S annotated)
+  1099853   Coprobacter fastidiosus                       reference genome now: GCF_982245605.1(no 16S annotated)
+
+summary: 15 no RefSeq assembly | 10 no reference genome | 9 reference genome without annotated 16S

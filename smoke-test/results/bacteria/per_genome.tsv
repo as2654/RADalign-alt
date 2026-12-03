@@ -1,0 +1,29 @@
+accession	organism	assembly_level	pick	n_rna_16S	n_gff_16S_lines	n_gff_16S_features	n_multipart_features	n_partial_rna	n_rna_16S_non_rRNA	n_identical	n_case_only	n_coord_match	n_gff_without_rna	n_rna_without_gff	copy_number_eq_line	copy_number_eq_feature	multiset_eq_line	multiset_eq_feature	rna_len_min	rna_len_max	EXACT	error
+GCF_023284025.1	Shewanella abyssi	Contig	random	6	6	6	0	6	0	6	0	6	0	0	1	1	1	1	54	679	1	
+GCF_001282685.1	Niameybacter massiliensis	Scaffold	random	12	12	12	0	3	0	12	0	12	0	0	1	1	1	1	127	1590	1	
+GCF_047553425.1	Paenirhizobium cremeum	Complete Genome	random	3	3	3	0	0	0	3	0	3	0	0	1	1	1	1	1560	1560	1	
+GCF_046773475.1	Nitratireductor aquimarinus	Complete Genome	random	2	2	2	0	0	0	2	0	2	0	0	1	1	1	1	1485	1485	1	
+GCF_045276205.1	Mycoplasmopsis adleri	Complete Genome	random	2	2	2	0	0	0	2	0	2	0	0	1	1	1	1	1513	1513	1	
+GCF_037157775.1	Pendulispora brunnea	Complete Genome	random	3	3	3	0	0	0	3	0	3	0	0	1	1	1	1	1558	1558	1	
+GCF_052920805.1	Aliivibrio wodanis	Contig	random	39	39	39	0	4	0	39	0	39	0	0	1	1	1	1	94	1571	1	
+GCF_030284685.1	Streptococcus raffinosi	Scaffold	random	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1548	1548	1	
+GCF_008000935.1	Flavobacterium alkalisoli	Complete Genome	random	3	3	3	0	0	0	3	0	3	0	0	1	1	1	1	1517	1517	1	
+GCF_000250635.1	Saprospira grandis str. Lewin	Complete Genome	random	3	3	3	0	0	0	3	0	3	0	0	1	1	1	1	1527	1527	1	
+GCF_002197845.1	Fimbriiglobus ruber	Contig	random	2	2	2	0	0	0	2	0	2	0	0	1	1	1	1	1497	1497	1	
+GCF_014651895.1	Rhodanobacter panaciterrae	Contig	random	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1545	1545	1	
+GCF_001038625.1	Clostridium carboxidivorans P7	Complete Genome	random	11	11	11	0	0	0	11	0	11	0	0	1	1	1	1	1512	1512	1	
+GCF_039531105.1	Microbacterium lacus	Scaffold	random	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1522	1522	1	
+GCF_013408985.1	Petropleomorpha daqingensis	Contig	random	3	3	3	0	0	0	3	0	3	0	0	1	1	1	1	1522	1522	1	
+GCF_002355415.1	Sulfurifustis variabilis	Complete Genome	random	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1532	1532	1	
+GCF_013394065.1	Streptomyces rectiverticillatus	Complete Genome	random	7	7	7	0	0	0	7	0	7	0	0	1	1	1	1	1524	1524	1	
+GCF_047425875.1	Macrococcus animalis	Complete Genome	random	5	5	5	0	0	0	5	0	5	0	0	1	1	1	1	1554	1554	1	
+GCF_022568775.1	Sphingomonas telluris	Contig	random	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1487	1487	1	
+GCF_003149515.1	Hymenobacter nivis	Complete Genome	random	3	3	3	0	0	0	3	0	3	0	0	1	1	1	1	1516	1516	1	
+GCF_904846305.1	Psychrobacter lutiphocae	Contig	random	4	4	4	0	0	0	4	0	4	0	0	1	1	1	1	1527	1540	1	
+GCF_055452595.1	Limosilactobacillus coleohominis	Contig	random	2	2	2	0	2	0	2	0	2	0	0	1	1	1	1	575	1077	1	
+GCF_031927985.1	Enterococcus dongliensis	Scaffold	random	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1560	1560	1	
+GCF_000412185.1	Euryhalocaulis caribicus	Contig	random	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1468	1468	1	
+GCF_900104445.1	Desulforhopalus singaporensis	Scaffold	random	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1543	1543	1	
+GCF_000013425.1	Staphylococcus aureus subsp. aureus NCTC 8325	Complete Genome	manual	5	5	5	0	0	0	5	0	5	0	0	1	1	1	1	1555	1557	1	
+GCF_001457635.1	Streptococcus pneumoniae	Complete Genome	manual	4	4	4	0	0	0	4	0	4	0	0	1	1	1	1	1546	1546	1	
+GCF_000008865.2	Escherichia coli O157:H7 str. Sakai	Complete Genome	manual	7	7	7	0	0	0	7	0	7	0	0	1	1	1	1	1538	1538	1	

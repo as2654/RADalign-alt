@@ -1,0 +1,4 @@
+[2026-12-02 19:37:45] host hal0386.amarel.rutgers.edu; OUTDIR=RADlib16S_test_40; LIMIT_PER_GROUP=40
+[2026-12-02 19:37:46] manifest: 80 genomes
+[2026-12-02 19:37:49] parsed: 155 16S records; missing rna files: 0
+[2026-12-02 19:37:49] origin/span confirmation: 0 flagged genomes + 5 controls

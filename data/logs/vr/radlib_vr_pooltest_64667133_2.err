@@ -1,0 +1,25 @@
+chunk alignment failed; retrying records one at a time
+Problem during alignment of sequence SSOG_RS19905
+
+Error: HMM banded trc DP mxes need 946.8>512.0 Mb limit (HMM mxes need an extra 66.0 Mb).
+Use --mxsize, --maxtau or --tau.
+# cmalign :: align sequences to a CM
+# INFERNAL 1.1.5 (Sep 2023)
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# CM file:                                     models/bacteria_model.cm
+# sequence file:                               RADlibVR_pooltest/work/bacteria_testpool_chunk_00002/in.fa
+# CM name:                                     genome_bacteria_062013_aligned_round1
+# saving alignment to file:                    RADlibVR_pooltest/work/bacteria_testpool_chunk_00002/aln.pfam
+# model configuration:                         global
+# maximum total DP matrix size set to:         512.00 Mb
+# saving alignment score info to file:         RADlibVR_pooltest/work/bacteria_testpool_chunk_00002/scores.txt
+# input sequence file format specified as:     fasta
+# output alignment format specified as:        Pfam
+# output alignment alphabet:                   DNA
+# posterior probability annotation:            off
+# number of worker threads:                    0 [--cpu]
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+/var/lib/slurm/slurmd/job64667133/slurm_script: line 113: 593755 Killed                  "${CMALIGN}" "${CMOPTS[@]}" --mxsize "${RETRY_MXSIZE}" --sfile "${WORK}/one.sc" -o "${WORK}/one.pfam" "${CM}" "${WORK}/one_in.fa" > "${WORK}/one.log" 2>&1
+[2026-12-02T21:23:11.336] error: Detected 1 oom_kill event in StepId=64667133.batch. Some of the step tasks have been OOM Killed.

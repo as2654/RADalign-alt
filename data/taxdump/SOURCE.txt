@@ -1,0 +1,6 @@
+file	taxdump.tar.gz
+url	https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/taxdump.tar.gz
+server_last_modified	Thu, 03 Dec 2026 02:29:41 GMT
+downloaded	2026-12-02 (login node)
+md5	79dfcab5a5ed362d85fe000fc2899fee (matches NCBI taxdump.tar.gz.md5)
+unpacked	nodes.dmp names.dmp merged.dmp delnodes.dmp

@@ -1,0 +1,24 @@
+[2026-12-02 22:03:58] hal0394.amarel.rutgers.edu job 64667378; taxonkit v0.20.0; Python 3.9.21
+[2026-12-02 22:03:58] 06a: taxonomy headers
+22:04:00.196 [33m[WARN][0m taxid 3435891 was deleted
+wrote 69074 headers to RADlib16S_headers.txt
+[2026-12-02 22:04:00] 06b: collapse by taxid
+69074 headers -> 23398 unique taxids in RADlib16S_headers_collapsed.txt
+
+validation:
+  ok    headers file: 69074 lines = 69074 RADlib16S records
+  ok    headers file: 0 lines off the header grammar
+  ok    collapsed: 23398 lines = 23398 distinct taxids
+  ok    collapsed: 0 lines off the header grammar
+  ok    collapsed: every RADlib16S locus tag listed exactly once
+  ok    collapsed: 0 lineages not in d;k;p;c;o;f;g;s slot form (a rank absent in NCBI = empty slot, as in the original)
+  info  taxids with all 8 slots empty (taxid not in taxdump; 06a writes ";;;;;;;"): 1  taxid=3435891 organism="Pasteurella paradagmatis" 
+  info  taxids with empty taxonomy (no lineage in taxdump): 0
+  info  06b warnings (same taxid, different organism/taxonomy; first kept): 0  (logs/06b_stderr.txt)
+  info  lineages with >=1 empty rank slot: 480
+
+vs original /projects/f_wj183_1/work/Avi/2026_RADscopeDB_setup/RADlib16S_headers_collapsed.txt:
+  taxids in both 19820 | identical lineage 19820 | lineage differs 0 | only in original 174 | only in new 3578
+f4addbe307669131c7b59c3404b8464a  RADlib16S_headers.txt
+58c7d09252d59f16b049ccf5fbc543aa  RADlib16S_headers_collapsed.txt
+[2026-12-02 22:04:01] done, exit 0

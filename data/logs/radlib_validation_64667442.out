@@ -1,0 +1,8 @@
+[2026-12-02 22:12:31] compare_headers
+  exit 0  -> validation/results/compare_headers.txt
+[2026-12-02 22:12:39] compare_taxids
+  exit 0  -> validation/results/compare_taxids.txt
+[2026-12-02 22:12:43] lost_species
+  exit 0  -> validation/results/lost_species.txt
+[2026-12-02 22:12:44] scan_n_runs
+  exit 0  -> validation/results/scan_n_runs.txt

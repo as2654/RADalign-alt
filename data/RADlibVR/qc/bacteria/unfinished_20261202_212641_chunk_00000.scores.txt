@@ -1,0 +1,6 @@
+#                                                                                     running time (s)                 
+#                                                                              -------------------------------          
+# idx  seq name             length  cm from    cm to  trunc    bit sc  avg pp  band calc  alignment      total  mem (Mb)
+# ---  -------------------  ------  -------  -------  -----  --------  ------  ---------  ---------  ---------  --------
+    1  REFERENCE_Ecoli_K12    1542        1     1430     no   1843.46       -       0.12       0.05       0.16     72.81
+    2  SSOG_RS19905           1469      935     1298     5'     19.48       -       2.23      10.90      13.13   1012.83

@@ -1,0 +1,26 @@
+accession	organism	assembly_level	n_rna_16S	n_gff_16S_lines	n_gff_16S_features	n_multipart_features	n_partial_rna	n_rna_16S_non_rRNA	n_identical	n_case_only	n_coord_match	n_gff_without_rna	n_rna_without_gff	copy_number_eq_line	copy_number_eq_feature	multiset_eq_line	multiset_eq_feature	rna_len_min	rna_len_max	EXACT	error
+GCF_013391085.1	Natronomonas halophila	Complete Genome	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1466	1466	1	
+GCF_013415885.1	Halosimplex rubrum	Complete Genome	2	2	2	0	0	0	2	0	2	0	0	1	1	1	1	1473	1473	1	
+GCF_000308215.1	Methanomassiliicoccus luminyensis B10	Contig	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1468	1468	1	
+GCF_013402875.1	Halorarum salinum	Complete Genome	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1472	1472	1	
+GCF_024266705.1	Natrinema gelatinilyticum	Complete Genome	2	2	2	0	0	0	2	0	2	0	0	1	1	1	1	1475	1475	1	
+GCF_023028345.1	Halorientalis marina	Complete Genome	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1472	1472	1	
+GCF_024204665.1	Natronosalvus rutilus	Complete Genome	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1475	1475	1	
+GCF_059623105.1	Halorubrum orientale	Contig	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1470	1470	1	
+GCF_019704315.1	Stygiolobus caldivivus	Complete Genome	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1493	1493	1	
+GCF_900110535.1	Halobacterium jilantaiense	Contig	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1473	1473	1	
+GCF_030734285.1	Natronococcus wangiae	Complete Genome	3	3	3	0	0	0	3	0	3	0	0	1	1	1	1	1471	1472	1	
+GCF_005222525.1	Metallosphaera sedula	Complete Genome	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1497	1497	1	
+GCF_000337355.1	Halorubrum kocurii JCM 14978	Contig	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1456	1456	1	
+GCF_005406125.1	Haloarcula mannanilytica	Contig	3	3	3	0	2	0	3	0	3	0	0	1	1	1	1	125	1472	1	
+GCF_002494345.1	Natrinema ejinorense	Contig	3	3	3	0	0	0	3	0	3	0	0	1	1	1	1	1474	1474	1	
+GCF_000337135.1	Natrialba chahannaoensis JCM 10990	Contig	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1564	1564	1	
+GCF_024227995.1	Halomicrococcus gelatinilyticus	Complete Genome	2	2	2	0	0	0	2	0	2	0	0	1	1	1	1	1471	1472	1	
+GCF_000179575.2	Methanothermococcus okinawensis IH1	Complete Genome	2	2	2	0	0	0	2	0	2	0	0	1	1	1	1	1469	1469	1	
+GCF_000337815.1	Haloferax mucosum ATCC BAA-1512	Contig	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1473	1473	1	
+GCF_029167205.1	Candidatus Methanocrinis alkalitolerans	Contig	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1475	1475	1	
+GCF_001402945.1	Acidiplasma aeolicum	Contig	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1470	1470	1	
+GCF_024362405.1	Halorarius litoreus	Complete Genome	1	1	1	0	0	0	1	0	1	0	0	1	1	1	1	1467	1467	1	
+GCF_004745425.1	Methanolobus halotolerans	Contig	4	4	4	0	3	0	4	0	4	0	0	1	1	1	1	456	1475	1	
+GCF_055380345.1	Halorubrum pallidum	Complete Genome	2	2	2	0	0	0	2	0	2	0	0	1	1	1	1	1470	1470	1	
+GCF_013342135.1	Haloterrigena gelatinilytica	Contig	4	4	4	0	0	0	4	0	4	0	0	1	1	1	1	1475	1475	1	

@@ -1,0 +1,17 @@
+host: hal0383.amarel.rutgers.edu  start: 2026-12-02 17:25:09  python: Python 3.9.21
+genomes tested:                25 (25 without errors)
+genomes EXACT:                 25/25
+16S copies  rna_from_genomic:  42
+16S copies  gff lines:         42  (RADLibCreator unit)
+16S copies  gff features:      42
+multi-part features:           0
+identical sequences:           42  (case-only diffs: 0)
+coordinates match:             42
+gff copies without rna record: 0
+rna records without gff copy:  0
+partial 16S (rna headers):     5
+16S products with gbkey!=rRNA: 0
+genomes with 0 16S copies:     0
+non-exact genomes: none
+tables: results/per_genome.tsv, per_copy.tsv
+end: 2026-12-02 17:25:12  exit: 0

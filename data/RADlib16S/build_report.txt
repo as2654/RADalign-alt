@@ -1,0 +1,407 @@
+RADlib16S build report  2026-12-02 20:13:35  host hal0388.amarel.rutgers.edu  job 64665849
+inputs: assembly_summary snapshots (see summary_provenance.tsv); rna_from_genomic files in anno-rna/
+LIMIT_PER_GROUP=0
+
+genomes in manifest:              23782
+missing rna_from_genomic files:   0
+archaea   genomes:    834   with 16S:    829   without 16S:     5   16S records:    1482
+bacteria  genomes:  22948   with 16S:  22571   without 16S:   377   16S records:   67592
+16S records total:                69074
+distinct taxids / names:          23398 / 23398
+partial records (< or > in loc):  18832
+records < 1000 bp:                16491
+join() records:                   0
+length != coordinate span:        0
+names with [] removed:            53 genomes
+
+VALIDATION
+malformed headers:                0
+duplicate record ids:             0
+empty/non-IUPAC sequences:        0
+records in manifest order:        yes
+group order:                      bacteria,archaea
+origin/span confirmations:        16 records checked, 0 not identical (see RADlib16S/ori_check.tsv)
+
+genomes without any 16S record:
+  bacteria	GCF_047721125.1	Acetobacter papayae
+  bacteria	GCF_025421555.1	Acidovorax bellezanensis
+  bacteria	GCF_039541955.1	Actinoallomurus oryzae
+  bacteria	GCF_001940455.1	Actinokineospora bangkokensis
+  bacteria	GCF_000374305.1	Actinomadura flavalba DSM 45200
+  bacteria	GCF_900188105.1	Actinomadura mexicana
+  bacteria	GCF_008727925.1	Adhaeribacter soli
+  bacteria	GCF_022662105.1	Aestuariivivens sediminis
+  bacteria	GCF_021228295.1	Agromyces humatus
+  bacteria	GCF_032063905.1	Alcaligenes phenolicus
+  bacteria	GCF_000374485.1	Algicola sagamiensis DSM 14643
+  bacteria	GCF_039543525.1	Algivirga pacifica
+  bacteria	GCF_002954715.1	Aliivibrio sifiae
+  bacteria	GCF_944320325.1	Alistipes megaguti
+  bacteria	GCF_009017255.1	Alkaliphilus serpentinus
+  bacteria	GCF_025628895.1	Alteromonas salexigens
+  bacteria	GCF_004362975.1	Aminicella lysinilytica
+  bacteria	GCF_003609605.1	Ammoniphilus oxalaticus
+  bacteria	GCF_039544415.1	Amnibacterium soli
+  bacteria	GCF_039542405.1	Amycolatopsis dongchuanensis
+  bacteria	GCF_028331025.1	Anabaenopsis arnoldii
+  bacteria	GCF_947087635.1	Anaerococcus tetradius
+  bacteria	GCF_002270055.1	Anaeromicrobium sediminis
+  bacteria	GCF_016820655.1	Anaeromonas frigoriresistens
+  bacteria	GCF_016820635.1	Anaeromonas gelatinilytica
+  bacteria	GCF_004138215.1	Anaerophilus nitritigenes
+  bacteria	GCF_036903315.1	Anaplasma bovis
+  bacteria	GCF_003003925.1	Aphanothece cf. minutissima CCALA 015
+  bacteria	GCF_003007785.1	Aphanothece hegewaldii CCALA 016
+  bacteria	GCF_041914625.1	Aquitalea pelogenes
+  bacteria	GCF_020741705.1	Bacteroides coprosuis
+  bacteria	GCF_000156195.1	Bacteroides finegoldii DSM 17565
+  bacteria	GCF_000375405.1	Bacteroides propionicifaciens DSM 19291 = JCM 14649
+  bacteria	GCF_965314425.1	Bacteroides rodentium
+  bacteria	GCF_042432615.1	Bhargavaea ullalensis
+  bacteria	GCF_001417815.1	Bifidobacterium aesculapii
+  bacteria	GCF_007559275.1	Bifidobacterium apousia
+  bacteria	GCF_016102005.1	Bifidobacterium choladohabitans
+  bacteria	GCF_002879615.1	Billgrantia endophytica
+  bacteria	GCF_008297955.1	Billgrantia pellis
+  bacteria	GCF_001039595.1	Bizionia psychrotolerans
+  bacteria	GCF_020686995.1	Blautia fusiformis
+  bacteria	GCF_018131105.1	Bradyrhizobium manausense
+  bacteria	GCF_000311785.1	Brevibacillus massiliensis
+  bacteria	GCF_039529845.1	Brevibacterium samyangense
+  bacteria	GCF_003254275.1	Breznakibacter xylanolyticus
+  bacteria	GCF_002289455.1	Brunnivagina elsteri CCALA 953
+  bacteria	GCF_902806695.1	Candidatus Methylobacter favarea
+  bacteria	GCF_002018015.1	Candidatus Synechococcus spongiarum LMB bulk15N
+  bacteria	GCF_029266045.1	Caproiciproducens galactitolivorans
+  bacteria	GCF_025336525.1	Chelativorans salis
+  bacteria	GCF_000428145.1	Chitinilyticum litopenaei DSM 21440
+  bacteria	GCF_900168065.1	Chitinophaga ginsengisegetis
+  bacteria	GCF_007829335.1	Chitinophaga polysaccharea
+  bacteria	GCF_048285835.1	Christiangramia aquimixticola
+  bacteria	GCF_048381525.1	Christiangramia qingdaonensis
+  bacteria	GCF_036762875.1	Clostridium cellulosi
+  bacteria	GCF_039521385.1	Clostridium oceanicum
+  bacteria	GCF_004011155.1	Clostridium prolinivorans
+  bacteria	GCF_014287925.1	Clostridium segne
+  bacteria	GCF_004359965.1	Cognatilysobacter segetis
+  bacteria	GCF_982245605.1	Coprobacter fastidiosus
+  bacteria	GCF_001412085.1	Corynebacterium lowii
+  bacteria	GCF_000379425.1	Corynebacterium lubricantis DSM 45231
+  bacteria	GCF_000375365.1	Corynebacterium mastitidis DSM 44356
+  bacteria	GCF_017307055.1	Corynebacterium mendelii
+  bacteria	GCF_001412105.1	Corynebacterium oculi
+  bacteria	GCF_900092335.1	Corynebacterium phoceense
+  bacteria	GCF_022641305.1	Corynebacterium provencense
+  bacteria	GCF_000427865.1	Corynebacterium sputi DSM 45148
+  bacteria	GCF_056633155.1	Cryptocyanus atlanticus LEGE 06306
+  bacteria	GCF_039536245.1	Cryptosporangium minutisporangium
+  bacteria	GCF_014191175.1	Cupriavidus alkaliphilus
+  bacteria	GCF_000381265.1	Curvibacter lanceolatus ATCC 14669
+  bacteria	GCF_002934005.1	Cuspidothrix issatschenkoi CHARLIE-1
+  bacteria	GCF_061129855.1	Daejeonella huanghensis
+  bacteria	GCF_050015995.1	Dapis brunnea BLCC-M229
+  bacteria	GCF_050016015.1	Dapis hubbardiae BLCC-M172
+  bacteria	GCF_050015975.1	Dapis purpurea BLCC-M126
+  bacteria	GCF_001466305.1	Defluviitalea phaphyphila
+  bacteria	GCF_003751385.1	Desulfosoma caldarium
+  bacteria	GCF_937907355.1	Desulfovibrio piger
+  bacteria	GCF_900128975.1	Devosia limi DSM 17137
+  bacteria	GCF_947090205.1	Dialister micraerophilus
+  bacteria	GCF_016102465.1	Ditibartonella apihabitans
+  bacteria	GCF_016100835.1	Ditibartonella choladocola
+  bacteria	GCF_001881565.1	Eisenbergiella tayi
+  bacteria	GCF_000382425.1	Empedobacter brevis NBRC 14943 = ATCC 43319
+  bacteria	GCF_026344075.1	Enterobacter nematophilus
+  bacteria	GCF_012568445.1	Enterobacteriaceae endosymbiont of Donacia vulgaris
+  bacteria	GCF_900108115.1	Epilithonimonas bovis DSM 19482
+  bacteria	GCF_001050515.1	Erwinia piriflorinigrans CFBP 5888
+  bacteria	GCF_025234715.1	Exiguobacterium himgiriensis
+  bacteria	GCF_905197545.1	Faecalicatena orotica
+  bacteria	GCF_003863335.1	Falsigemmobacter faecalis
+  bacteria	GCF_039544205.1	Ferrimonas gelatinilytica
+  bacteria	GCF_900129905.1	Ferrimonas marina
+  bacteria	GCF_030412265.1	Fictibacillus terranigra
+  bacteria	GCF_040045115.1	Flavobacterium adhaerens
+  bacteria	GCF_007830415.1	Flavobacterium cheniae
+  bacteria	GCF_004634245.1	Flavobacterium foetidum
+  bacteria	GCF_003312425.1	Flavobacterium psychrolimnae
+  bacteria	GCF_004634195.1	Flavobacterium salilacus subsp. salilacus
+  bacteria	GCF_000686885.1	Flavobacterium sasangense DSM 21067
+  bacteria	GCF_016792105.1	Frankia luti
+  bacteria	GCF_016786305.1	Frankia nepalensis
+  bacteria	GCF_022808915.1	Fundidesulfovibrio terrae
+  bacteria	GCF_027920745.1	Gallibacterium faecale
+  bacteria	GCF_009193135.1	Georgenia satyanarayanai
+  bacteria	GCF_003260095.1	Glaesserella australis
+  bacteria	GCF_002128405.1	Gottfriedia solisilvae
+  bacteria	GCF_016909015.1	Gracilibacillus alcaliphilus
+  bacteria	GCF_014193375.1	Halomonas campaniensis
+  bacteria	GCF_000620045.1	Halomonas halodenitrificans DSM 735
+  bacteria	GCF_900116705.1	Halomonas korlensis
+  bacteria	GCF_000621205.1	Halotalea alkalilenta DSM 17697
+  bacteria	GCF_977524365.1	Hankyongella ginsenosidimutans
+  bacteria	GCF_000817785.2	Hassallia byssoidea VB512170
+  bacteria	GCF_947428325.1	Helicobacter japonicus
+  bacteria	GCF_057715735.1	Heliomicrobium sulfidophilum
+  bacteria	GCF_041927465.1	Herbiconiux wuyangfengii
+  bacteria	GCF_002904165.1	Herbinix hemicellulosilytica
+  bacteria	GCF_020687205.1	Hominisplanchenecus faecis
+  bacteria	GCF_020686965.1	Hominiventricola filiformis
+  bacteria	GCF_000379965.1	Hoylesella nanceiensis DSM 19126 = JCM 15639
+  bacteria	GCF_963541955.1	Hoylesella pleuritidis
+  bacteria	GCF_062036558.1	Hydrocoryne soluta BLCC-M350
+  bacteria	GCF_030580865.1	Hymenobacter aranciens
+  bacteria	GCF_014699055.1	Hymenobacter armeniacus
+  bacteria	GCF_012275535.1	Hymenobacter artigasi
+  bacteria	GCF_008727865.1	Hymenobacter busanensis
+  bacteria	GCF_002797555.1	Hymenobacter chitinivorans DSM 11115
+  bacteria	GCF_014333615.1	Hymenobacter citatus
+  bacteria	GCF_015773195.1	Hymenobacter guriensis
+  bacteria	GCF_015694725.1	Hymenobacter jeongseonensis
+  bacteria	GCF_016427535.1	Hymenobacter madidus
+  bacteria	GCF_014699115.1	Hymenobacter montanus
+  bacteria	GCF_900188255.1	Hymenobacter mucosus
+  bacteria	GCF_016056375.1	Hymenobacter negativus
+  bacteria	GCF_030518335.1	Hymenobacter plasmatis
+  bacteria	GCF_014333525.1	Hymenobacter puniceus
+  bacteria	GCF_030542105.1	Hymenobacter rubellus
+  bacteria	GCF_015694525.1	Hymenobacter ruricola
+  bacteria	GCF_977987795.1	Intestinibacillus massiliensis
+  bacteria	GCF_051380905.1	Janthinobacterium darwini
+  bacteria	GCF_057440575.1	Johannesbaptistia floridana
+  bacteria	GCF_975902315.1	Kaarinaea lacus
+  bacteria	GCF_028330895.1	Kamptonema animale CS-326
+  bacteria	GCF_003002055.1	Kineococcus rhizosphaerae
+  bacteria	GCF_039528135.1	Kitasatospora nipponensis
+  bacteria	GCF_014656195.1	Kitasatospora xanthocidica
+  bacteria	GCF_000382245.1	Kushneria aurantia DSM 21353
+  bacteria	GCF_002591895.1	Lacimicrobium alkaliphilum
+  bacteria	GCF_016634425.1	Lacisediminihabitans changchengi
+  bacteria	GCF_008727875.1	Larkinella humicola
+  bacteria	GCF_025370785.1	Laspinema olomoucense D3b
+  bacteria	GCF_016786215.1	Legionella bononiensis
+  bacteria	GCF_042649825.1	Legionella dresdenensis
+  bacteria	GCF_020806065.1	Legionella petroniana
+  bacteria	GCF_047631075.1	Limimaricola cinnabarinus
+  bacteria	GCF_034932365.1	Limnoraphis robusta BA-68 BA1
+  bacteria	GCF_900186125.1	Listeria goaensis
+  bacteria	GCF_014841105.1	Lolliginicoccus lacisalsi
+  bacteria	GCF_024363565.1	Lutispora saccharofermentans
+  bacteria	GCF_000817775.3	Lyngbya confervoides BDU141951
+  bacteria	GCF_003056725.1	Mangrovicoccus ximenensis
+  bacteria	GCF_900188415.1	Maribacter sedimenticola
+  bacteria	GCF_000425265.1	Maridesulfovibrio zosterae DSM 11974
+  bacteria	GCF_012926615.1	Marinigracilibium pacificum
+  bacteria	GCF_004792665.1	Marinobacter orientalis
+  bacteria	GCF_014201735.1	Marinobacter oulmenensis
+  bacteria	GCF_002744715.1	Marinobacter profundi
+  bacteria	GCF_011074795.1	Marinobacter salicampi
+  bacteria	GCF_900111555.1	Marinobacter segnicrescens
+  bacteria	GCF_019795155.1	Marinobacterium arenosum
+  bacteria	GCF_004339595.1	Marinobacterium mangrovicola
+  bacteria	GCF_019084545.1	Marinobacterium ramblicola
+  bacteria	GCF_039523315.1	Marinomonas arenicola
+  bacteria	GCF_042655665.1	Massilia suwonensis
+  bacteria	GCF_003003775.1	Merismopedia glauca CCAP 1448/3
+  bacteria	GCF_003931895.1	Mesohalobacter salilacus
+  bacteria	GCF_900241015.1	Metaprevotella massiliensis
+  bacteria	GCF_036448855.1	Methylobacterium ajmalii
+  bacteria	GCF_001720135.1	Methylobrevis pamukkalensis
+  bacteria	GCF_000496735.2	Methyloglobulus morosus KoM1
+  bacteria	GCF_034531355.1	Microbacterium xanthum
+  bacteria	GCF_017303155.1	Microbulbifer salipaludis
+  bacteria	GCF_013179805.1	Microcoleus asticus IPMA8
+  bacteria	GCF_036706025.1	Microcoleus attenuatus A2_D2
+  bacteria	GCF_036704555.1	Microcoleus ladakhensis LAD1_D1
+  bacteria	GCF_036704925.1	Microcoleus malodorus F10_B6
+  bacteria	GCF_036700565.1	Microcoleus pseudofavosus SVA1_A4
+  bacteria	GCF_004331455.1	Micromonospora zingiberis
+  bacteria	GCF_040656155.1	Microtetraspora glauca
+  bacteria	GCF_015694465.1	Microvirga alba
+  bacteria	GCF_016427565.1	Microvirga splendida
+  bacteria	GCF_015694425.1	Microvirga terrestris
+  bacteria	GCF_030283135.1	Mixta mediterraneensis
+  bacteria	GCF_029224645.1	Mogibacterium kristiansenii
+  bacteria	GCF_003668565.1	Mycetocola zhadangensis
+  bacteria	GCF_032883035.1	Mycobacterium appelbergii
+  bacteria	GCF_019050325.1	Mycobacterium fortunisiensis
+  bacteria	GCF_003408705.1	Mycobacterium uberis
+  bacteria	GCF_019856635.1	Mycolicibacterium austroafricanum
+  bacteria	GCF_048284645.1	Mycoplasma haliaeeti
+  bacteria	GCF_048284715.1	Mycoplasma milvi
+  bacteria	GCF_048284415.1	Mycoplasma paraquilae
+  bacteria	GCF_054456995.1	Mycoplasma tracheobuteonis
+  bacteria	GCF_900114085.1	Myroides guanonis
+  bacteria	GCF_010091945.1	Myxacorys almedinensis A
+  bacteria	GCF_014207605.1	Negativicoccus succinicivorans
+  bacteria	GCF_003362805.1	Neobacillus piezotolerans
+  bacteria	GCF_002934605.1	Neolewinella xylanilytica
+  bacteria	GCF_000153345.1	Neptuniibacter caesariensis
+  bacteria	GCF_038900315.1	Neptuniibacter pectenicola
+  bacteria	GCF_000422765.1	Neptunomonas japonica DSM 18939
+  bacteria	GCF_000153205.1	Nitrococcus mobilis Nb-231
+  bacteria	GCF_000429645.1	Niveispirillum irakense DSM 11586
+  bacteria	GCF_042658545.1	Nocardia lasii
+  bacteria	GCF_039528155.1	Nocardioides dubius
+  bacteria	GCF_003194625.1	Nocardioides solisilvae
+  bacteria	GCF_003121585.1	Nocardioides speluncae
+  bacteria	GCF_000341265.1	Nocardiopsis prasina DSM 43845
+  bacteria	GCF_963923915.1	Nodularia chucula CCY0103
+  bacteria	GCF_039525605.1	Nonomuraea longicatena
+  bacteria	GCF_039529435.1	Nonomuraea maheshkhaliensis
+  bacteria	GCF_004353825.1	Occultella glacieicola
+  bacteria	GCF_002869745.1	Oceaniglobus roseus
+  bacteria	GCF_004365405.1	Oceanimonas baumannii
+  bacteria	GCF_002242685.1	Oceanimonas doudoroffii
+  bacteria	GCF_042654105.1	Oceanobacillus aidingensis
+  bacteria	GCF_014647195.1	Oceanobacillus indicireducens
+  bacteria	GCF_000422425.1	Oceanospirillum beijerinckii DSM 7166
+  bacteria	GCF_900167095.1	Oceanospirillum multiglobuliferum
+  bacteria	GCF_003838225.1	Okeania hirsuta
+  bacteria	GCF_900608495.1	Olavius algarvensis spirochete endosymbiont
+  bacteria	GCF_900100755.1	Onishia taeanensis
+  bacteria	GCF_021272345.1	Ornithinimicrobium sediminis
+  bacteria	GCF_004804335.1	Pacificoceanicola onchidii
+  bacteria	GCF_003614185.1	Paenibacillus aceti
+  bacteria	GCF_039536325.1	Paenibacillus hodogayensis
+  bacteria	GCF_050516475.1	Paenibacillus ottowii
+  bacteria	GCF_009728735.1	Pantoea phytobeneficialis
+  bacteria	GCF_002811195.1	Pantoea rodasii
+  bacteria	GCF_022213065.1	Paraburkholderia tagetis
+  bacteria	GCF_056633055.1	Paraciimarium castrense LEGE 11436
+  bacteria	GCF_000953675.1	Paraclostridium sordellii
+  bacteria	GCF_001854655.1	Parafrankia colletiae
+  bacteria	GCF_003130405.1	Pararcticibacter amylolyticus
+  bacteria	GCF_900129215.1	Pedobacter caeni
+  bacteria	GCF_003313505.1	Pedobacter nanyangensis
+  bacteria	GCF_060581885.1	Peptoniphilus lacydonensis
+  bacteria	GCF_045159795.1	Peribacillus muralis
+  bacteria	GCF_975968855.1	Petrachloros mirabilis
+  bacteria	GCF_001904725.1	Phormidium ambiguum IAM M-71
+  bacteria	GCF_017313335.1	Phormidium pseudopriestleyi FRX01
+  bacteria	GCF_002954455.1	Photobacterium aquimaris
+  bacteria	GCF_002954725.1	Photobacterium phosphoreum
+  bacteria	GCF_000612035.1	Photorhabdus aegyptia
+  bacteria	GCF_900167335.1	Pilibacter termitis
+  bacteria	GCF_001720395.1	Piscirickettsia litoralis
+  bacteria	GCF_030827785.1	Planktomarina temperata
+  bacteria	GCF_016820615.1	Planococcus beijingensis
+  bacteria	GCF_042650625.1	Planomonospora corallina
+  bacteria	GCF_025753815.1	Plectonema radiosum NIES-515
+  bacteria	GCF_030546575.1	Pontibacter coccineus
+  bacteria	GCF_016427525.1	Pontibacter humidus
+  bacteria	GCF_003576375.1	Pontibacter oryzae
+  bacteria	GCF_040278685.1	Pontibacter populi
+  bacteria	GCF_015694705.1	Pontibacter rufus
+  bacteria	GCF_015262605.1	Prevotella aurantiaca
+  bacteria	GCF_000430525.1	Prevotella corporis DSM 18810 = JCM 8529
+  bacteria	GCF_009728485.1	Prevotella vespertina
+  bacteria	GCF_048268605.1	Primorskyibacter flagellatus
+  bacteria	GCF_001305515.1	Prosthecodimorpha hirschii
+  bacteria	GCF_039540575.1	Pseudaeromonas paramecii
+  bacteria	GCF_021608225.1	Pseudalkalibacillus berkeleyi
+  bacteria	GCF_060327105.1	Pseudanabaena cf. curta LEGE 10371
+  bacteria	GCF_042643375.1	Pseudoalteromonas fenneropenaei
+  bacteria	GCF_046712425.1	Pseudoalteromonas tetraodonis
+  bacteria	GCF_039581215.1	Pseudomonas halotolerans
+  bacteria	GCF_015461805.1	Pseudomonas pisciculturae
+  bacteria	GCF_017795185.1	Pseudooceanicola nitratireducens
+  bacteria	GCF_009789075.1	Pseudooceanicola pacificus
+  bacteria	GCF_036963885.1	Pseudorhizobium pelagicum
+  bacteria	GCF_024733015.1	Pseudosulfitobacter koreensis
+  bacteria	GCF_000422785.1	Pseudovibrio exalbescens DSM 16456
+  bacteria	GCF_000420245.1	Psychromonas hadalis ATCC BAA-638
+  bacteria	GCF_000296695.1	Rheinheimera nanhaiensis E407-8
+  bacteria	GCF_001752395.1	Rheinheimera salexigens
+  bacteria	GCF_011319365.1	Rhizobium flavescens
+  bacteria	GCF_030068445.1	Roseofilum halophilum BLCC-M91
+  bacteria	GCF_028330985.1	Roseofilum reptotaenium CS-1145
+  bacteria	GCF_042683245.1	Rubritalea tangerina
+  bacteria	GCF_007896435.1	Rummeliibacillus suwonensis
+  bacteria	GCF_020859565.1	Saccharothrix luteola
+  bacteria	GCF_042684865.1	Salibacterium lacus
+  bacteria	GCF_008298015.1	Salinicola corii
+  bacteria	GCF_900102915.1	Salinimicrobium catena
+  bacteria	GCF_003814815.1	Salisediminibacterium halotolerans
+  bacteria	GCF_022786785.1	Schaalia hyovaginalis
+  bacteria	GCF_000426565.1	Segatella albensis DSM 11370 = JCM 12258
+  bacteria	GCF_000184945.1	Segatella buccae ATCC 33574
+  bacteria	GCF_000373185.1	Segatella paludivivens DSM 17968 = JCM 13650
+  bacteria	GCF_014647215.1	Shewanella aestuarii
+  bacteria	GCF_014648035.1	Shewanella algicola
+  bacteria	GCF_015069875.1	Shewanella benthica
+  bacteria	GCF_042646185.1	Shewanella submarina
+  bacteria	GCF_009994065.1	Shewanella vesiculosa
+  bacteria	GCF_010994755.1	Shinella lacus
+  bacteria	GCF_039536865.1	Sphingobacterium ginsenosidimutans
+  bacteria	GCF_036480755.1	Sphingomonas aquatilis
+  bacteria	GCF_030678875.1	Sphingomonas aurea
+  bacteria	GCF_016427505.1	Sphingomonas mollis
+  bacteria	GCF_030546695.1	Sphingomonas natans
+  bacteria	GCF_020687785.1	Sphingopyxis yananensis
+  bacteria	GCF_918697755.1	Spiroplasma endosymbiont of Phyllotreta cruciferae
+  bacteria	GCF_014699005.1	Spirosoma profusum
+  bacteria	GCF_016765695.1	Sporosalibacterium faouarense
+  bacteria	GCF_022557135.1	Staphylococcus coagulans
+  bacteria	GCF_963877135.1	Stenomitos frigidus ULC18
+  bacteria	GCF_032054965.1	Stenotrophomonas chelatiphaga
+  bacteria	GCF_017304535.1	Stenotrophomonas nitritireducens
+  bacteria	GCF_001586935.1	Sterolibacterium denitrificans
+  bacteria	GCF_000787775.1	Streptacidiphilus carbonis
+  bacteria	GCF_006385165.1	Streptococcus symci
+  bacteria	GCF_039530985.1	Streptomyces albiaxialis
+  bacteria	GCF_023701525.1	Streptomyces albipurpureus
+  bacteria	GCF_039533285.1	Streptomyces atrovirens
+  bacteria	GCF_039527835.1	Streptomyces aureus
+  bacteria	GCF_014649415.1	Streptomyces badius
+  bacteria	GCF_004784475.1	Streptomyces bauhiniae
+  bacteria	GCF_039521185.1	Streptomyces blastmyceticus
+  bacteria	GCF_042678285.1	Streptomyces caeni
+  bacteria	GCF_002214185.1	Streptomyces capitiformicae
+  bacteria	GCF_001642695.1	Streptomyces chilikensis
+  bacteria	GCF_044765825.1	Streptomyces flaveolus
+  bacteria	GCF_039533385.1	Streptomyces graminearus
+  bacteria	GCF_001027185.1	Streptomyces incarnatus
+  bacteria	GCF_001748305.1	Streptomyces luteocolor
+  bacteria	GCF_042434075.1	Streptomyces palmae
+  bacteria	GCF_002911015.1	Streptomyces populi
+  bacteria	GCF_039534525.1	Streptomyces rameus
+  bacteria	GCF_039533825.1	Streptomyces rectiviolaceus
+  bacteria	GCF_006335015.1	Streptomyces sedi
+  bacteria	GCF_003999195.1	Streptomyces soli
+  bacteria	GCF_000154965.1	Streptomyces sviceus ATCC 29083
+  bacteria	GCF_039525155.1	Streptomyces thermoalcalitolerans
+  bacteria	GCF_039526425.1	Streptomyces thermospinosisporus
+  bacteria	GCF_003270085.1	Streptomyces triticisoli
+  bacteria	GCF_039532945.1	Streptomyces viridochromogenes
+  bacteria	GCF_042650425.1	Streptosporangium jomthongense
+  bacteria	GCF_034091795.1	Suipraeoptans intestinalis
+  bacteria	GCF_030770395.1	Telluria beijingensis
+  bacteria	GCF_964513065.1	Tenacibaculum xiamenense
+  bacteria	GCF_001561915.1	Tepidibacillus decaturensis
+  bacteria	GCF_003268475.1	Thermogemmatispora tikiterensis
+  bacteria	GCF_003609645.1	Thermohalobacter berrensis
+  bacteria	GCF_022419185.1	Thermomonas flagellata
+  bacteria	GCF_000220155.1	Thermophagus xiamenensis
+  bacteria	GCF_036847465.1	Thermovirga lienii
+  bacteria	GCF_016653465.1	Thiocystis minor
+  bacteria	GCF_018917285.1	Tissierella carlieri
+  bacteria	GCF_040566545.1	Uliginosibacterium flavum
+  bacteria	GCF_000373965.1	Uliginosibacterium gangwonense DSM 18521
+  bacteria	GCF_000772945.1	Ureibacillus manganicus DSM 26584
+  bacteria	GCF_959600285.1	Veillonella magna
+  bacteria	GCF_947090115.1	Veillonella montpellierensis
+  bacteria	GCF_001895205.1	Vibrio injensis
+  bacteria	GCF_009695545.1	Victivallis lenta
+  bacteria	GCF_010994035.1	Virgibacillus aidingensis
+  bacteria	GCF_020640915.1	Waterburya agarophytonicola KI4
+  bacteria	GCF_004323185.1	Westiellopsis prolifica IICB1
+  bacteria	GCF_002006795.1	Wohlfahrtiimonas populi
+  bacteria	GCF_918315375.1	Wolbachia endosymbiont of Chironomus riparius
+  bacteria	GCF_036711655.1	Wolbachia endosymbiont of Pentidionis agamae
+  bacteria	GCF_028598775.1	Xenorhabdus aichiensis
+  archaea	GCF_920984865.1	Candidatus Nanopusillus massiliensis
+  archaea	GCF_900112175.1	Halogeometricum rufum
+  archaea	GCF_003610195.1	Halopiger aswanensis
+  archaea	GCF_024494565.1	Halorubrum rutilum
+  archaea	GCF_002287195.1	Methanosphaera cuniculi

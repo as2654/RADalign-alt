@@ -1,0 +1,27 @@
+[2026-12-02 22:10:00] hal0391.amarel.rutgers.edu job 64667423; taxonkit v0.20.0; Python 3.9.21
+[2026-12-02 22:10:00] 06a: taxonomy headers
+22:10:02.593 [33m[WARN][0m taxid 3435891 was deleted
+wrote 69074 headers to RADlib16S_headers.txt
+[2026-12-02 22:10:02] 06b: collapse by taxid
+69074 headers -> 23398 unique taxids in RADlib16S_headers_collapsed.txt
+[2026-12-02 22:10:02] applying taxonomy_overrides.tsv
+  override taxid 3435891: applied to 1 line(s) of RADlib16S_headers.txt
+  override taxid 3435891: applied to 1 line(s) of RADlib16S_headers_collapsed.txt
+
+validation:
+  ok    headers file: 69074 lines = 69074 RADlib16S records
+  ok    headers file: 0 lines off the header grammar
+  ok    collapsed: 23398 lines = 23398 distinct taxids
+  ok    collapsed: 0 lines off the header grammar
+  ok    collapsed: every RADlib16S locus tag listed exactly once
+  ok    collapsed: 0 lineages not in d;k;p;c;o;f;g;s slot form (a rank absent in NCBI = empty slot, as in the original)
+  info  taxids with all 8 slots empty (taxid not in taxdump; 06a writes ";;;;;;;"): 0  
+  info  taxids with empty taxonomy (no lineage in taxdump): 0
+  info  06b warnings (same taxid, different organism/taxonomy; first kept): 0  (logs/06b_stderr.txt)
+  info  lineages with >=1 empty rank slot: 479
+
+vs original /projects/f_wj183_1/work/Avi/2026_RADscopeDB_setup/RADlib16S_headers_collapsed.txt:
+  taxids in both 19820 | identical lineage 19820 | lineage differs 0 | only in original 174 | only in new 3578
+aa639c075c32f7258a344eca2629eea3  RADlib16S_headers.txt
+341e30fb6d4d1bb828c2e5171b915bac  RADlib16S_headers_collapsed.txt
+[2026-12-02 22:10:03] done, exit 0

@@ -1,0 +1,17 @@
+group: bacteria  host: hal0383.amarel.rutgers.edu  start: 2026-12-02 17:54:30  python: Python 3.9.21
+genomes tested:                28 (28 without errors)
+genomes EXACT:                 28/28
+16S copies  rna_from_genomic:  134
+16S copies  gff lines:         134  (RADLibCreator unit)
+16S copies  gff features:      134
+multi-part features:           0
+identical sequences:           134  (case-only diffs: 0)
+coordinates match:             134
+gff copies without rna record: 0
+rna records without gff copy:  0
+partial 16S (rna headers):     15
+16S products with gbkey!=rRNA: 0
+genomes with 0 16S copies:     0
+non-exact genomes: none
+tables: results/bacteria/per_genome.tsv, per_copy.tsv
+end: 2026-12-02 17:54:34  exit: 0

@@ -1,0 +1,40 @@
+[2026-12-02 21:28:42] finalize on hal0383.amarel.rutgers.edu, job 64667172
+[2026-12-02 21:29:41] missing per-locus files: 0
+[2026-12-02 21:30:03] assembled RADlibVR/RADlibVR.fa: 621666 entries
+RADlibVR build report  2026-12-02 21:30:04  job 64667172
+models: bacteria -> models/bacteria_model.cm, archaea -> models/archaea_model.cm (RDP Infernal 1.1 training set, June 2013)
+cmalign: Infernal 1.1.5, -g --dnaout --noprob --outformat Pfam --cpu 0 --mxsize 512 (truncated alignment on); single-record retries and pool reruns may use a larger --mxsize (see pool/resubmissions.tsv)
+regions: Yarza 2014 E. coli K-12 coordinates (models/variable_regions.tsv)
+
+slices (informational):         bacteria: 136/? chunks + 1 pool slices done   archaea: 3/? chunks + 0 pool slices done   
+RADlib16S records:              69074
+per-locus VR files missing:     0   (RADlibVR/missing_vr_files.txt)
+records that failed in cmalign: 1 ever, 0 still unresolved
+RADlibVR.fa entries:            621666   (expected 621666)   lines 1243332 (expected 1243332)
+header lines differing from RADlib16S + region (diff): 0
+
+Per group (QC rows from qc/<group>/*chunk_NNNNN.tsv, one per locus tag, newest wins):
+  bacteria: records 67592 | negative bit score 10 | truncated alignment 18710 | records with >=1 empty region 17984
+    region  empty   mean_len
+    V1       7710       26.3
+    V2      10986      104.1
+    V3      14731       56.1
+    V4      14812      106.3
+    V5      15054       57.9
+    V6      14801       57.7
+    V7      14959       56.9
+    V8      15171       51.2
+    V9      13670       30.9
+  archaea: records 1482 | negative bit score 0 | truncated alignment 328 | records with >=1 empty region 322
+    region  empty   mean_len
+    V1        127        9.8
+    V2        135      108.8
+    V3        232       37.6
+    V4        225      106.8
+    V5        230       61.7
+    V6        232       51.2
+    V7        249       65.0
+    V8        250       51.7
+    V9        238       18.7
+
+[2026-12-02 21:30:07] done, exit 0

@@ -1,0 +1,83 @@
+# validation/compare_headers.sh  2026-12-02 22:12:31  job 64667442
+== 1. structure and header grammar
+old RADlib16S: last byte = \n
+old RADlib16S: headers 58347 | off-grammar 12 | with [] 183 | odd/empty name spacing 30 | CR 0 | entries with >1 seq line 0 | with no seq line 0 | empty seq lines 0 | max seq line 3604 | lowercase seq lines 0 | non-ACGTN seq lines 163
+   e.g. >AB6B37_RS01935 taxid=570162 organism="Fretibacter rubidus"
+   e.g. >KK102_RS15670 taxid=2838947 organism="Enterobacter quasimori"
+   OFF >ECs_R0001 taxid=386585 organism="Escherichia coli O157.1
+   OFF >ECs_R0006 taxid=386585 organism="Escherichia coli O157.2
+   OFF >ECs_R0010 taxid=386585 organism="Escherichia coli O157.3
+   OFF >ECs_R0011 taxid=386585 organism="Escherichia coli O157.4
+   OFF >ECs_R0014 taxid=386585 organism="Escherichia coli O157.5
+new RADlib16S: last byte = \n
+new RADlib16S: headers 69074 | off-grammar 0 | with [] 0 | odd/empty name spacing 0 | CR 0 | entries with >1 seq line 0 | with no seq line 0 | empty seq lines 0 | max seq line 2667 | lowercase seq lines 0 | non-ACGTN seq lines 178
+   e.g. >B1R32_RS16185 taxid=1960156 organism="Abditibacterium utsteinense"
+   e.g. >FOC79_RS03980 taxid=46125 organism="Abiotrophia defectiva"
+old RADlibVR : last byte = \n
+old RADlibVR : headers 525123 | off-grammar 0 | with [] 1647 | odd/empty name spacing 270 | CR 0 | entries with >1 seq line 0 | with no seq line 0 | empty seq lines 110764 | max seq line 968 | lowercase seq lines 0 | non-ACGTN seq lines 186 | region-order breaks 0
+   e.g. >AVL56_RS00155 taxid=233316 organism="Alteromonas stellipolaris" variable_region=1
+   e.g. >AVL56_RS00155 taxid=233316 organism="Alteromonas stellipolaris" variable_region=2
+new RADlibVR : last byte = \n
+new RADlibVR : headers 621666 | off-grammar 0 | with [] 0 | odd/empty name spacing 0 | CR 0 | entries with >1 seq line 0 | with no seq line 0 | empty seq lines 123812 | max seq line 1200 | lowercase seq lines 0 | non-ACGTN seq lines 226 | region-order breaks 0
+   e.g. >B1R32_RS16185 taxid=1960156 organism="Abditibacterium utsteinense" variable_region=1
+   e.g. >B1R32_RS16185 taxid=1960156 organism="Abditibacterium utsteinense" variable_region=2
+
+== 2. exact header comparison on shared locus tags
+RADlib16S: shared keys 56887 | identical 56200 (98.79%) | different 687 | only in old 1460 | only in new 12187
+   taxid differs                                 54
+      old >ACKTT0_RS00025 taxid=94624 organism="Bordetella petrii"
+      new >ACKTT0_RS00025 taxid=3692173 organism="Bordetella saccharivorans"
+      old >ACKTT0_RS12385 taxid=94624 organism="Bordetella petrii"
+      new >ACKTT0_RS12385 taxid=3692173 organism="Bordetella saccharivorans"
+      old >ACKTT0_RS23465 taxid=94624 organism="Bordetella petrii"
+      new >ACKTT0_RS23465 taxid=3692173 organism="Bordetella saccharivorans"
+   old name has [] (bracket removed in new)      181
+      old >DTPSY_RS05490 taxid=535289 organism="[Acidovorax] ebreus TPSY"
+      new >DTPSY_RS05490 taxid=535289 organism="Acidovorax ebreus TPSY"
+      old >DTPSY_RS15325 taxid=535289 organism="[Acidovorax] ebreus TPSY"
+      new >DTPSY_RS15325 taxid=535289 organism="Acidovorax ebreus TPSY"
+      old >DTPSY_RS16345 taxid=535289 organism="[Acidovorax] ebreus TPSY"
+      new >DTPSY_RS16345 taxid=535289 organism="Acidovorax ebreus TPSY"
+   old name is a truncated prefix of new         17
+      old >SOIL9_RS15350 taxid=1210884 organism=""
+      new >SOIL9_RS15350 taxid=1210884 organism="Gemmata massiliana"
+      old >SOIL9_RS28160 taxid=1210884 organism=""
+      new >SOIL9_RS28160 taxid=1210884 organism="Gemmata massiliana"
+      old >SOIL9_RS39105 taxid=1210884 organism=""
+      new >SOIL9_RS39105 taxid=1210884 organism="Gemmata massiliana"
+   organism name differs otherwise               435
+      old >N912_RS0116775 taxid=1123023 organism="Pseudonocardia acaciae DSM 45401"
+      new >N912_RS0116775 taxid=1123023 organism="Actinospineispora acaciae DSM 45401"
+      old >N912_RS0143525 taxid=1123023 organism="Pseudonocardia acaciae DSM 45401"
+      new >N912_RS0143525 taxid=1123023 organism="Actinospineispora acaciae DSM 45401"
+      old >N912_RS0148245 taxid=1123023 organism="Pseudonocardia acaciae DSM 45401"
+      new >N912_RS0148245 taxid=1123023 organism="Actinospineispora acaciae DSM 45401"
+RADlibVR : shared keys 511983 | identical 505908 (98.81%) | different 6075 | only in old 13140 | only in new 109683
+   taxid differs                                 486
+      old >ACKTT0_RS00025 taxid=94624 organism="Bordetella petrii" variable_region=1
+      new >ACKTT0_RS00025 taxid=3692173 organism="Bordetella saccharivorans" variable_region=1
+      old >ACKTT0_RS00025 taxid=94624 organism="Bordetella petrii" variable_region=2
+      new >ACKTT0_RS00025 taxid=3692173 organism="Bordetella saccharivorans" variable_region=2
+      old >ACKTT0_RS00025 taxid=94624 organism="Bordetella petrii" variable_region=3
+      new >ACKTT0_RS00025 taxid=3692173 organism="Bordetella saccharivorans" variable_region=3
+   old name has [] (bracket removed in new)      1629
+      old >DTPSY_RS05490 taxid=535289 organism="[Acidovorax] ebreus TPSY" variable_region=1
+      new >DTPSY_RS05490 taxid=535289 organism="Acidovorax ebreus TPSY" variable_region=1
+      old >DTPSY_RS05490 taxid=535289 organism="[Acidovorax] ebreus TPSY" variable_region=2
+      new >DTPSY_RS05490 taxid=535289 organism="Acidovorax ebreus TPSY" variable_region=2
+      old >DTPSY_RS05490 taxid=535289 organism="[Acidovorax] ebreus TPSY" variable_region=3
+      new >DTPSY_RS05490 taxid=535289 organism="Acidovorax ebreus TPSY" variable_region=3
+   old name is a truncated prefix of new         153
+      old >SOIL9_RS15350 taxid=1210884 organism="" variable_region=1
+      new >SOIL9_RS15350 taxid=1210884 organism="Gemmata massiliana" variable_region=1
+      old >SOIL9_RS15350 taxid=1210884 organism="" variable_region=2
+      new >SOIL9_RS15350 taxid=1210884 organism="Gemmata massiliana" variable_region=2
+      old >SOIL9_RS15350 taxid=1210884 organism="" variable_region=3
+      new >SOIL9_RS15350 taxid=1210884 organism="Gemmata massiliana" variable_region=3
+   organism name differs otherwise               3807
+      old >N912_RS0116775 taxid=1123023 organism="Pseudonocardia acaciae DSM 45401" variable_region=1
+      new >N912_RS0116775 taxid=1123023 organism="Actinospineispora acaciae DSM 45401" variable_region=1
+      old >N912_RS0116775 taxid=1123023 organism="Pseudonocardia acaciae DSM 45401" variable_region=2
+      new >N912_RS0116775 taxid=1123023 organism="Actinospineispora acaciae DSM 45401" variable_region=2
+      old >N912_RS0116775 taxid=1123023 organism="Pseudonocardia acaciae DSM 45401" variable_region=3
+      new >N912_RS0116775 taxid=1123023 organism="Actinospineispora acaciae DSM 45401" variable_region=3

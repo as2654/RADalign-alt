@@ -1,0 +1,33 @@
+[2026-12-02 19:39:12] host hal0383.amarel.rutgers.edu; OUTDIR=RADlib16S_test_40; LIMIT_PER_GROUP=40
+[2026-12-02 19:39:13] manifest: 80 genomes
+[2026-12-02 19:39:14] parsed: 155 16S records; missing rna files: 0
+[2026-12-02 19:39:14] origin/span confirmation: 0 flagged genomes + 5 controls
+[2026-12-02 19:39:54] confirmation: 16 identical, 0 not identical
+RADlib16S build report  2026-12-02 19:39:54  host hal0383.amarel.rutgers.edu  job 64665385
+inputs: assembly_summary snapshots (see summary_provenance.tsv); rna_from_genomic files in anno-rna/
+LIMIT_PER_GROUP=40
+
+genomes in manifest:              80
+missing rna_from_genomic files:   0
+archaea   genomes:     40   with 16S:     39   without 16S:     1   16S records:      42
+bacteria  genomes:     40   with 16S:     39   without 16S:     1   16S records:     113
+16S records total:                155
+distinct taxids / names:          78 / 79
+partial records (< or > in loc):  29
+records < 1000 bp:                24
+join() records:                   0
+length != coordinate span:        0
+names with [] removed:            0 genomes
+
+VALIDATION
+malformed headers:                0
+duplicate record ids:             0
+empty/non-IUPAC sequences:        0
+records in manifest order:        yes
+group order:                      bacteria,archaea
+origin/span confirmations:        16 records checked, 0 not identical (see RADlib16S_test_40/ori_check.tsv)
+
+genomes without any 16S record:
+  bacteria	GCF_002973605.1	Abditibacterium utsteinense
+  archaea	GCF_920984865.1	Candidatus Nanopusillus massiliensis
+[2026-12-02 19:39:54] done, exit 0

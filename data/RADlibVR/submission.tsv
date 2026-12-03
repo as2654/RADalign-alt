@@ -1,0 +1,5 @@
+submitted_at	group	job_id	tasks	chunk	max_concurrent
+2026-12-02 21:04:50	bacteria	64666870	136	500	50
+2026-12-02 21:04:50	archaea	64666871	3	500	50
+2026-12-02 21:04:50	finalize	64666872	1	-	-
+2026-12-02 21:09:14	bacteria_rerun_39-49_exclude_halk0107	64667027	11	500	-

@@ -1,0 +1,3 @@
+submitted_at	pool	group	job_id	records	tasks	chunk	max_concurrent	mxsize	retry_mxsize	mem	time	exclude
+2026-12-02 21:27:41	RADlibVR/pool/unfinished_20261202_212641.tsv	bacteria	64667171	1	1	50	50	1024	1024	3G	01:00:00	halk0107
+2026-12-02 21:27:41	RADlibVR/pool/unfinished_20261202_212641.tsv	finalize	64667172	-	1	-	-	-	-	-	-	halk0107

@@ -1,0 +1,55 @@
+# validation/compare_taxids.sh  2026-12-02 22:12:39  job 64667442
+taxdump: taxdump
+distinct taxids : old 19994 | new 23398 | shared 19820 | only in old 174 | only in new 3578
+species-level   : old 19939 | new 23395 | old species present in new 19906 | old species absent from new 33
+(species = taxdump species ancestor of each taxid, after following merged.dmp)
+
+  A taxid merged by NCBI into one we have              taxids   42  records   149
+      225894      1 rec  Glutamicibacter ardleyensis
+      223900      1 rec  Chromohalobacter japonicus
+      58354      10 rec  Kitasatospora paracochleata
+      3236919     1 rec  Curtobacterium aurantiacum
+  B same locus tags, reassigned to another taxid       taxids    1  records     7
+      141679      7 rec  Photorhabdus laumondii subsp. laumondii  -> 2218628
+  C genome not in new set; species still present       taxids   97  records   260
+      1304273     2 rec  Salinisphaera hydrothermalis EPR70
+      1430440     2 rec  Magnetospirillum gryphiswaldense MSR-1 v2
+      2828363     1 rec  Corynebacterium parakroppenstedtii
+      1122140     1 rec  Kushneria indalinina DSM 14324
+  D genome not in new set; species absent from new     taxids   34  records   100
+      2040638     1 rec  Tychonema bourrellyi FEM_GT703
+      45060       3 rec  Legionella donaldsonii
+      1763828     1 rec  Hankyongella ginsenosidimutans
+      1871029     1 rec  Intestinibacillus massiliensis
+      2867439     3 rec  Listeria ilorinensis
+      2880703     6 rec  Sangeribacter muris
+      2875777     2 rec  [Mycobacterium] vasticus
+      1499680    10 rec  Bacillus rubiinfantis
+      3419008     7 rec  Pectobacterium sinaloense
+      620903      1 rec  Negativicoccus succinicivorans
+      875454      1 rec  Peptoniphilus rhinitidis 1-13
+      328075      7 rec  Actinocorallia cavernae
+      1308821     1 rec  Candidatus Nitrospira salsa
+      1846211     1 rec  Planomonospora algeriensis
+      3015171     1 rec  Mesorhizobium salmacidum
+      1468413     3 rec  Bacillus massilioanorexius
+      46203       2 rec  Actinocorallia glomerata
+      248905      1 rec  Zobellia amurskyensis
+      2841263     1 rec  Candidatus Minimicrobia naudis
+      3015175     1 rec  Mesorhizobium argentiipisi
+      1325724     1 rec  Brevundimonas vancanneytii
+      3156618     2 rec  Gordonia oleivorans
+      2185104     1 rec  Elioraea thermophila
+      1673725     3 rec  Peptoniphilus lacydonensis
+      1099853     5 rec  Coprobacter fastidiosus
+      237530     22 rec  Paenibacillus cineris
+      2913557     1 rec  Aestuariivivens sediminis
+      3234185     1 rec  Gracilimonas aurantiaca
+      350058      2 rec  Mycolicibacterium vanbaalenii PYR-1
+      1858653     2 rec  Agromyces mangrovi Wang et al. 2018
+      318424      2 rec  Mycolicibacterium rufum
+      989370      2 rec  Bradyrhizobium manausense
+      1387277     1 rec  Primorskyibacter flagellatus
+      1806669     1 rec  Neptuniibacter pectenicola
+
+per-taxid table: validation/results/old_only_taxids.tsv
