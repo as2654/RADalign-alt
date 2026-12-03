@@ -1,6 +1,6 @@
-# RADlib rebuild (2026-12-02)
+# RADalign-alt: updated RADlib databases (2026-12-02)
 
-This folder rebuilds the **RADlib** reference databases used by RADSuite (RADalign / RADscopeDB) from scratch:
+This repository builds an updated version of the **RADlib** reference databases used by RADSuite (RADalign / RADscopeDB). It is an alternative to the RADlib bundled with RADalign, with the same file names and header format, refreshed to the RefSeq reference genomes of 2 December 2026:
 
 | Output | What it is | Size | md5 |
 |---|---|---|---|
@@ -8,7 +8,7 @@ This folder rebuilds the **RADlib** reference databases used by RADSuite (RADali
 | `data/RADlibVR/RADlibVR.fa` | V1–V9 cut out of each RADlib16S record (9 entries per record, V1…V9 in order) | 621,666 entries | `3a25f67f479916df3996323a4235c3e9` |
 | `data/RADlib16S_headers_collapsed.txt` | RADscopeDB header table: one line per taxid, its locus tags comma-joined, with an 8-rank NCBI lineage | 23,398 lines | `341e30fb6d4d1bb828c2e5171b915bac` |
 
-**Why rebuild?** The published `RADlib16S.fa` (RADalign `inst/extdata`) lacks every organism that sorts between *Shigella boydii* and *Tepidibacillus*, including *Staphylococcus* and *Streptococcus*. That file was built from NCBI `datasets` downloads that lost data. This rebuild reads NCBI's FTP site directly, writes the same header format, and checks each step.
+**What's different.** Genomes come straight from NCBI's FTP site (`assembly_summary.txt` plus each assembly's `rna_from_genomic` file, every file md5-verified) instead of the NCBI `datasets` tool, whose bulk downloads can be inconsistent. V regions are cut with the covariance model matched to each domain: archaeal for archaea, bacterial for bacteria. Every build step writes its own validation report. Compared with the bundled RADlib16S (58,347 records from 19,994 taxids), this version has 69,074 records from 23,398 taxids.
 
 > **Manual edit (the only one in the build):** in `RADlib16S_headers_collapsed.txt` (and `RADlib16S_headers.txt`), the lineage for ***Pasteurella paradagmatis* (taxid 3435891)** was **added by hand**, not taken from NCBI Taxonomy. Details are in [Step 7](#step-7--radscopedb-header-table-06_radscope_headerssbatch).
 
